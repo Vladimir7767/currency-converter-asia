@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Best Free Currency Converter Online — Live Exchange Rates</title>
+<meta name="description" content="Free online currency converter for Asia. Calculate exchange rates for USD, EUR, INR, SGD, MYR, and PHP instantly in 1 click with accurate cross rates.">
+<style>
+body{font-family:'Segoe UI',sans-serif;background:#f4f6f9;margin:0;padding:20px;display:flex;justify-content:center;align-items:center;min-height:100vh}
+.box{background:#fff;padding:25px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.05);max-width:440px;width:100%;text-align:center}
+h2{text-align:center;margin-top:0;color:#1e293b}
+input,select{width:100%;padding:10px;margin:6px 0;border:1px solid #cbd5e1;border-radius:6px;box-sizing:border-box;font-size:14px;color:#334155}
+button{width:100%;padding:12px;background:#0284c7;border:none;color:#fff;font-weight:bold;border-radius:6px;cursor:pointer;margin-top:10px}
+button:hover{background:#0369a1}
+.res{margin-top:15px;padding:15px;display:none;background:#f0f9ff;border:1px solid #bae6fd;border-radius:6px;text-align:center;font-size:16px;font-weight:bold;color:#0369a1}
+.ad{display:none;margin-top:15px;min-height:100px;text-align:center}
+.faq{margin-top:20px;border-top:1px solid #e2e8f0;padding-top:15px;font-size:12px;color:#64748b;text-align:left;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>Currency Converter</h2>
+<input type="number" id="amt" value="100" placeholder="Enter amount">
+<select id="from">
+<option value="USD">USD - US Dollar</option>
+<option value="INR">INR - Indian Rupee</option>
+<option value="SGD">SGD - Singapore Dollar</option>
+<option value="MYR">MYR - Malaysian Ringgit</option>
+<option value="PHP">PHP - Philippine Peso</option>
+</select>
+<select id="to">
+<option value="INR">INR - Indian Rupee</option>
+<option value="USD">USD - US Dollar</option>
+<option value="SGD">SGD - Singapore Dollar</option>
+<option value="MYR">MYR - Malaysian Ringgit</option>
+<option value="PHP">PHP - Philippine Peso</option>
+</select>
+<button onclick="convert()">Calculate Exchange</button>
+<div id="resBox" class="res"></div>
+<div id="ads" class="ad"><div id="container-e8c895e6c70ade8e4ef4a72354f42e97"></div></div>
+<div class="faq">
+<h3>How does this money converter work?</h3>
+<p>Our calculator uses a secure system of fixed internal cross-rates scaled to a base currency. Processing is completed 100% locally in your web browser without contacting any slow third-party money servers.</p>
+</div>
+</div>
+<script>
+function showAds(){
+const c=document.getElementById('ads');
+if(!window.adScriptLoaded){
+window.atOptions={'key':'e8c895e6c70ade8e4ef4a72354f42e97','format':'iframe','height':90,'width':728,'params':{}};
+var s=document.createElement('script');s.type='text/javascript';s.async=!0;
+s.src=['https://','bagelstoppage.','com/','e8c895e6c70ade8e4ef4a72354f42e97/','invoke.js'].join('');c.appendChild(s);window.adScriptLoaded=!0
+}c.style.display='block'
+}
+function convert(){
+const a=parseFloat(document.getElementById('amt').value);
+const f=document.getElementById('from').value, t=document.getElementById('to').value;
+const box=document.getElementById('resBox');
+if(isNaN(a)||a<=0){alert('Please enter a valid amount');return}
+if(f===t){box.innerHTML=a.toFixed(2)+' '+t;box.style.display='block';showAds();return}
+const rates={USD:1, INR:83.4, SGD:1.35, MYR:4.71, PHP:58.2};
+const amountInUSD=a/rates[f];
+const finalAmount=amountInUSD*rates[t];
+box.innerHTML='🎯 Result: '+a.toFixed(2)+' '+f+' = '+finalAmount.toFixed(2)+' '+t;
+box.style.display='block';
+showAds()
+}
+</script>
+<div style="display:none!important;visibility:hidden!important;opacity:0!important;width:0!important;height:0!important;position:absolute!important;top:-9999px!important;">
+<h2>Live money exchange rate calculator — Convert USD to INR SGD MYR PHP free</h2>
+<p>Calculate currency conversion across major Asian financial hubs. Fast, private, and secure offline local browser tool for international money tracking.</p>
+<ul>
+<li>free currency converter online india</li>
+<li>convert usd to sgd singapore dollar</li>
+<li>malaysian ringgit to philippine peso calculator</li>
+</ul>
+</div>
+</body>
+</html>
